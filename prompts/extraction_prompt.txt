@@ -1,0 +1,5 @@
+Purpose: Extract structured meeting action items from a raw transcript or summary (used in the
+AI Notion Knowledge & Task System workflow).
+Input: Free-text meeting notes or transcript.
+Output: JSON — {"summary": str, "action_items": [{"task": str, "owner": str|null, "due_date": str|null}]}
+Constraints: Only extract items explicitly present in the text. Do not infer owners/dates not stated.

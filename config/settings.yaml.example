@@ -1,0 +1,16 @@
+# Non-secret, environment-agnostic configuration.
+# Secrets always come from .env — this file is for tunables only.
+
+pipelines:
+  business_automation:
+    high_value_score_threshold: 80
+    default_crm_provider: hubspot
+
+rate_limits:
+  default_per_minute: 60
+  webhook_per_minute: 120
+
+retry:
+  max_attempts: 4
+  backoff_base_seconds: 0.5
+  backoff_max_seconds: 8

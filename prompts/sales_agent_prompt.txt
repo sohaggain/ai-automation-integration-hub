@@ -1,0 +1,4 @@
+Purpose: Qualify a lead based on research findings and recommend a next action.
+Input: Research Agent output (summary, industry, key_facts, confidence).
+Output: JSON — {"qualified": bool, "score": int 0-100, "reasoning": str, "recommended_action": str}
+Constraints: Score >= 80 triggers mandatory human approval before any CRM/email action downstream.

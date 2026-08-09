@@ -1,0 +1,4 @@
+Purpose: Produce a concise pipeline-run summary for team notification (Reporting Agent / Slack).
+Input: Structured results dict from all prior pipeline steps.
+Output: Plain text, 3-6 lines, no markdown headers — suitable for a Slack message.
+Constraints: Surface errors/skipped steps clearly; do not hide failures to make the summary look clean.
