@@ -38,7 +38,7 @@ class Settings(BaseSettings):
     default_llm_model: str = "claude-sonnet-4-6"
 
     # Automation platforms
-    n8n_base_url: str = "http://localhost:5678"
+    n8n_base_url: str = ""
     n8n_api_key: str = ""
     n8n_webhook_secret: str = ""
     make_api_key: str = ""
